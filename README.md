@@ -13,7 +13,12 @@ I build things at the intersection of **backend systems** and **AI engineering**
 
 ---
 
-## 🧠 Featured Project
+## 🧠 Featured Projects
+
+### [qwenCobol](https://github.com/AlexThunder01/qwenCobol)
+Fine-tuned Qwen3.6-27B (DoRA) to write COBOL, with a training pipeline where every example is *compiled and executed* against the real GnuCOBOL compiler before it's allowed into the dataset.  
+**88.4% compile rate** (beats the published open-source SOTA, 73.95%) · **36.3% Pass@1** (2x GPT-4o) · <$120 total GPU cost  
+→ [Full write-up](https://github.com/AlexThunder01/qwenCobol) · [Model on Hugging Face](https://huggingface.co/AlexThunder0/qwen-cobol-27b)
 
 ### [Thyroid-Nodule-AI](https://github.com/AlexThunder01/Thyroid-Nodule-AI)
 Deep Learning CAD pipeline for thyroid nodule diagnosis on 7,000+ ultrasound images.  
@@ -33,6 +38,7 @@ Benchmarks CNNs (EfficientNetV2, ConvNeXt) vs Vision Transformers (DINOv3).
 
 **AI & Data Science**  
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/HuggingFace-FFD21E?style=flat&logo=huggingface&logoColor=black)
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat&logo=langchain&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
 
